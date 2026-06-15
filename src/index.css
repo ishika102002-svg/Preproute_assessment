@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* Root layout */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #f5f7fb;
+  font-family: Inter, sans-serif;
+
+  /* Prevent browser page scrolling */
+  overflow: hidden;
+}
+
+/* Content area scroll class */
+.content-scroll {
+  height: calc(100vh - 60px);
+  overflow-y: scroll; /* force scrollbar */
+  overflow-x: hidden;
+}
+
+/* Chrome, Edge, Safari */
+.content-scroll::-webkit-scrollbar,
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+.content-scroll::-webkit-scrollbar-track,
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+  border-radius: 9999px;
+}
+
+.content-scroll::-webkit-scrollbar-thumb,
+::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 9999px;
+}
+
+.content-scroll::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #9ca3af #f3f4f6;
+}
